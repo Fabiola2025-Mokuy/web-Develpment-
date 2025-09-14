@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bringing Web Pages to Life with CSS & JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS3 Transitions and Animations for Dynamic Styling Effects</h1>
+    <div class="container">
+        <button class="button">click here!</button>
+        <div class="pulsing-icon"></div>
+    </div>
+
+    <h2>Color Control</h2>
+    <button onclick="changeColor('green')">Green color</button>
+    <button onclick="changeColor('orange')">Orange color</button>
+    <div id="myBox"></div>
+
+    <main class="container-modal">
+        <h1>Animated Modal Pop-up</h1>
+        <p>Click the button for a task.</p>
+        <button id="openModalBtn">Task</button>
+    </main>
+
+    <h1> UPPS....Console!</h1>
+    
+    <div id="modal" class="modal-container">
+        <div class="modal-content">
+            <span id="closeModalBtn" class="close-btn">&times;</span>
+            <h2>Welcome!</h2>
+            <p>You have successfully completed the task!</p>
+            <p>Congratulations</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
